@@ -1,1 +1,3 @@
-Welcome to the links wiki!
+Welcome to the Links wiki!
+
+* [Config Directives](https://github.com/yung-turabian/links/wiki/Config-Directives)
