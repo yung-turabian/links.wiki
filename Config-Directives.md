@@ -18,7 +18,7 @@
   infer_kinds                      false
   infer_recursive_types            guarded
   internal_base_url
-  jslibdir                         /home/hendog4eva/Development/links/lib/js
+  jslibdir                         {directory-built-from}/links/lib/js
   jsliburl                         /lib/
   links_file_paths                 .
   measure_performance              false
@@ -29,7 +29,7 @@
   optimise                         false
   output_file                      a.js
   port                             8080
-  prelude                          /home/hendog4eva/Development/links/prelude.links
+  prelude                          {directory-built-from}/links/prelude.links
   print_colours                    false
   print_pretty                     true
   print_types_pretty               true
@@ -64,7 +64,7 @@
   show_unification                 false
   simplify_types                   false
   ssl                              false
-  stdlib_path                      /home/hendog4eva/Development/links/lib/stdlib
+  stdlib_path                      {directory-built-from}/links/lib/stdlib
   switch_functions                 false
   typecheck_ir                     false
   typecheck_only                   false
