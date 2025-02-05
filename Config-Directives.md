@@ -1,4 +1,4 @@
-User settings
+```User settings
   check_top_level_purity           false
   coerce_null_integers             false
   database_args
@@ -91,4 +91,4 @@ System settings
 | |   | | , \| |   /  \  \
 | |___| | |\ \ | |\ \ _\  \
 |_____|_|_| \__|_| \_|____/
-Welcome to Links version 0.9.9 (Burghmuirhead)
+Welcome to Links version 0.9.9 (Burghmuirhead)```
